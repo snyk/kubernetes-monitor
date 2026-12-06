@@ -34,7 +34,7 @@
     "format:check": "prettier --check '{src,test}/**/*.{js,ts,json,yml}'"
   },
   "dependencies": {
-    "@aws-sdk/client-ecr": "^3.1183.0",
+    "@aws-sdk/client-ecr": "^3.1184.0",
     "@kubernetes/client-node": "^2.0.2",
     "@snyk/dep-graph": "^2.17.0",
     "async": "^3.2.6",
