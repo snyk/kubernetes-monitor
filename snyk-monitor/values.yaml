@@ -31,7 +31,7 @@ integrationApi: ""
 # The registry from which to pull the snyk-monitor image.
 image:
   repository: snyk/kubernetes-monitor
-  tag: 2.26.0
+  tag: 2.26.4
   # Optional. Takes precedence over the tag above when set, for deployment tools that overwrite it.
   releaseTag: ""
   pullPolicy: Always
@@ -188,6 +188,9 @@ sysdig:
   secretName: sysdig-eve-secret
   # The minumum pollingIntervalMins is 30
   pollingIntervalMins: 30
+  # TLS certificates of the Sysdig endpoint are verified against the system CAs
+  # and extraCaCerts. Set to true only for endpoints with untrusted certificates.
+  skipTlsVerify: false
 
 strategy:
   type: RollingUpdate
