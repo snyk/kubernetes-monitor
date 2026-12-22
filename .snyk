@@ -41,7 +41,7 @@ ignore:
           Remove when lework/skopeo-binary publishes a skopeo build with
           Go >= 1.26.10 and SKOPEO_VERSION is bumped.
           See https://security.snyk.io/vuln/SNYK-GOLANG-STDCRYPTOX509-21400137
-        expires: 2027-01-15T00:00:00.000Z
+        expires: 2027-02-01T00:00:00.000Z
         created: 2026-11-23T00:00:00.000Z
   SNYK-GOLANG-GITHUBCOMGOJOSEGOJOSEV4-21755478:
     - 'github.com/go-jose/go-jose/v4':
@@ -57,6 +57,6 @@ ignore:
           release with go-jose >= 4.1.6 is available as a lework binary and
           SKOPEO_VERSION is bumped.
           See https://security.snyk.io/vuln/SNYK-GOLANG-GITHUBCOMGOJOSEGOJOSEV4-21755478
-        expires: 2027-01-15T00:00:00.000Z
+        expires: 2027-02-01T00:00:00.000Z
         created: 2026-11-24T00:00:00.000Z
 patch: {}
